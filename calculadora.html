@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="./prog_excel.js"defer></script>
+    <link rel="stylesheet" href="./style.css">
+    <title>Calculadora do Cidadão</title>
+</head>
+<body>
+    <h1>Calculadora de Custo</h1>
+    <br>
+    <select  id="tipo">
+        <option value="Valor Futuro de Capital">Valor Futuro de Capital</option>
+        <option value="Aplicação com Depósitos Regulares">Aplicação com Depósitos Regulares</option>
+        <option value="Financiamento com Prestações Fixas">Financiamento com Prestações Fixas</option>
+    </select><br>
+
+    <label for="peso">Digite o Valor</label><br>
+    <input type="text" id="Valor"><br>
+
+    <label for="altura">Digite o Juros</label><br>
+    <input type="text" id="juros"><br>
+
+    <label for="altura">Digite os Meses</label><br>
+    <input type="text" id="Meses"><br>
+
+    <button onclick="principal()">Calcular</button><br>
+    <div id="resposta"></div>
+</body>
+</html>
